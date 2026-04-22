@@ -1,0 +1,13 @@
+COMMAND/BEHAVIOR                    TECHNIQUE ID    TECHNIQUE NAME
+─────────────────────────────────────────────────────────────────
+nmap -sV 192.168.1.0/24            T1046           Network Service Scanning
+net user hacker P@ss /add          T1136.001       Create Local Account
+reg add HKLM\...\Run /v evil       T1547.001       Registry Run Key Persistence
+schtasks /create /tn evil          T1053.005       Scheduled Task
+powershell -enc <base64>           T1059.001       PowerShell
+certutil -decode file.b64          T1140           Deobfuscate/Decode Files
+net localgroup administrators      T1069.001       Local Groups Discovery
+whoami /priv                       T1033           System Owner Discovery
+ipconfig /all                      T1016           System Network Config Discovery
+wevtutil cl Security               T1070.001       Clear Windows Event Logs
+mimikatz sekurlsa::logonpasswords  T1003.001       LSASS Memory Dump

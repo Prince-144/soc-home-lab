@@ -1,0 +1,41 @@
+═══════════════════════════════════════════════
+INCIDENT RESPONSE REPORT — Case 001
+Analyst  : Prince
+Date     : Wednesday 22 April 2026 11:29:03 AM IST
+Systems  : WinVM-Prince (192.168.1.150)
+           Kali-SOC    (192.168.1.100)
+═══════════════════════════════════════════════
+
+ALERTS DETECTED:
+────────────────
+[HIGH]     Rule 4151  — Multiple firewall drops from same source
+           Likely cause: Port scan from 192.168.1.100
+           MITRE: T1046 - Network Service Scanning
+
+[MEDIUM]   Rule 61104 — Service startup type changed
+           Service: TermService (RDP)
+           MITRE: T1543.003 - Windows Service
+
+[LOW]      Rule 60106 — Windows logon success
+           MITRE: T1078 - Valid Accounts
+
+TIMELINE:
+──────────
+11:14 — First firewall drop burst (Nmap scan #1)
+11:18 — Second firewall drop burst (Nmap scan #2)
+11:19 — RDP service configuration changed
+11:20 — Multiple successful logons
+11:22 — Third firewall drop burst detected
+
+CONCLUSION:
+────────────
+Reconnaissance activity detected from internal IP
+192.168.1.100. Port scanning followed by service
+modification. Recommend investigating source host.
+
+ACTIONS TAKEN:
+───────────────
+- Alerts documented and escalated
+- Source IP identified as lab attack machine
+- No actual compromise detected (lab environment)
+═══════════════════════════════════════════════

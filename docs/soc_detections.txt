@@ -1,0 +1,20 @@
+╔══════════════════════════════════════════════════════════════╗
+║           SOC DETECTION CHEAT SHEET — ATT&CK MAPPED          ║
+╠══════════════════════════════════════════════════════════════╣
+║ WHAT YOU SEE IN LOGS          │ TECHNIQUE    │ SEVERITY      ║
+╠══════════════════════════════════════════════════════════════╣
+║ 5x failed logins same IP      │ T1110.001    │ HIGH          ║
+║ Login at 3am unusual time     │ T1078        │ MEDIUM        ║
+║ New local admin account       │ T1136.001    │ HIGH          ║
+║ cmd.exe from word.exe         │ T1566.001    │ CRITICAL      ║
+║ PowerShell encoded command    │ T1059.001    │ HIGH          ║
+║ New scheduled task created    │ T1053.005    │ HIGH          ║
+║ New registry Run key          │ T1547.001    │ HIGH          ║
+║ Process from C:\Temp          │ T1059        │ HIGH          ║
+║ Security log cleared          │ T1070.001    │ CRITICAL      ║
+║ RDP login from new IP         │ T1021.001    │ HIGH          ║
+║ Large outbound data transfer  │ T1048        │ HIGH          ║
+║ DNS to unusual domain         │ T1071.004    │ MEDIUM        ║
+║ Nmap scan from internal host  │ T1046        │ MEDIUM        ║
+║ New service installed         │ T1543.003    │ HIGH          ║
+╚══════════════════════════════════════════════════════════════╝

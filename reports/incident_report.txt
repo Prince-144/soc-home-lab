@@ -1,0 +1,4 @@
+Incident investigated at Thursday 09 April 2026 02:41:47 PM IST
+Logged in users: maxi     seat0        2026-04-09 12:16
+maxi     tty2         2026-04-09 12:16
+Open connections: Netid State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
